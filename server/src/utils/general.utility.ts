@@ -1,0 +1,1 @@
+export const getBlogSelector = (value: string) => (value.match(/^[0-9a-fA-F]{24}$/) ? { _id: value } : { slug: value });

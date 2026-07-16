@@ -1,0 +1,22 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css";
+
+@import "nativewind/theme";
+
+@theme {
+    --color-background: #fff9e3;
+    --color-foreground: #081126;
+    --color-card: #fff8e7;
+    --color-muted: #f6eecf;
+    --color-muted-foreground: #747474;
+    --color-primary: #081126;
+    --color-accent: #ea7a53;
+    --color-border: rgba(0, 0, 0, 0.1);
+
+    --font-quicksand: "quicksand-light";
+    --font-quicksand: "quicksand-regular";
+    --font-quicksand-medium: "quicksand-medium";
+    --font-quicksand-semisemibold: "quicksand-semisemibold";
+    --font-quicksand-semibold: "quicksand-semibold";
+}
